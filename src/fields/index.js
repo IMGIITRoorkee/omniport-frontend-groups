@@ -6,7 +6,7 @@ import { Editor } from '@tinymce/tinymce-react'
 
 export const RTField = props => (	 
   <Editor
-    apikey="fb3pb0ana4mvi60jwhefs3g2u3501d9s915efud2rh6ax2ek"
+    apikey={process.env.REACT_APP_TINYMCE_API_KEY || ''}
     init={{
       menubar: false,
       plugins: [
